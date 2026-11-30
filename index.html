@@ -74,7 +74,7 @@
 
 <script>
   const tg = window.Telegram && window.Telegram.WebApp;
-  const inTg = !!(tg && tg.initData);
+  const inTg = !!(tg && tg.platform && tg.platform !== "unknown");
   const N = Math.min(12, Math.max(5, parseInt(new URLSearchParams(location.search).get("n")) || 8));
   document.getElementById("n1").textContent = N;
 
